@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Exported personal tax backups & reports
+taxtrackr-backup-*.json
+taxtrackr-encrypted-*.json
+taxtrackr-*.csv
+
+# Test & tool caches
+coverage
+.vite
+.vitest
+.cache
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.local
+*.swp
+.vscode/*
+!.vscode/extensions.json
+.idea
